@@ -17,7 +17,7 @@ I build **Java backends** and explore how **AI agents** can work with files and 
   <img src="./assets/lab.png" width="100%" alt="Agent Failure Lab — Why did one pair of headphones turn into three orders? Replay five AI agent failures and test fixes in your browser, in English or Chinese. No API key needed.">
 </picture></a></p>
 
-**[Try the lab](https://adminsisitery.github.io/agent-failure-lab/#orders/2/en)** · [中文体验](https://adminsisitery.github.io/agent-failure-lab/#orders/2/zh) · [Take the 5-question quiz](https://adminsisitery.github.io/agent-failure-lab/#quiz/en)
+**[Try the lab](https://adminsisitery.github.io/agent-failure-lab/#orders/2/en)** · [中文体验](https://adminsisitery.github.io/agent-failure-lab/#orders/2/zh) · [Take the quiz](https://adminsisitery.github.io/agent-failure-lab/#quiz/en)
 
 <p><a href="https://github.com/adminsisitery/myCloud"><picture>
   <source media="(max-width: 700px), (min-width: 768px) and (max-width: 990px)" srcset="./assets/cloud-mobile.png">
