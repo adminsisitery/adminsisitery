@@ -5,6 +5,10 @@
   <img src="./assets/night.gif" width="100%" alt="StickToJava80 · Java Backend / AI Agents · A penguin coding above the city at night">
 </picture></p>
 
+I’m a senior at a crappy university in China. Four internships later, I still can’t land a job. I love building demos and dream of turning them into products.
+
+> 一个中国垃圾大学的大四学生，有过四段实习经历，找不到工作，喜欢做demo，向往做产品
+
 I build **Java backends** and explore how **AI agents** can work with files and business data.
 
 ## <img src="./assets/folder.png" width="25" alt=""> Projects
